@@ -26,7 +26,7 @@ cleanup:Add(workspace.SomePart)
 cleanup:Destroy()
 ```
 
-See [`examples/`](examples/) for usage and [`docs/`](docs/) for module behavior. Tests under `tests/` are TestEZ-style specs. The GitHub Actions workflow checks formatting, linting, and Rojo project builds; it does not execute the specs in Roblox Studio. No test or CI run is claimed by this initial commit.
+See [`examples/`](examples/) for usage and [`docs/`](docs/) for module behavior. Tests under `tests/` are TestEZ-style specs. The GitHub Actions workflow checks formatting, linting, and Rojo project builds; it does not execute the specs in Roblox Studio. No test or CI run is claimed by these commits.
 
 ## Development
 
@@ -35,7 +35,7 @@ Install Rojo, StyLua, and Selene, then run:
 ```sh
 rojo build default.project.json -o build.rbxlx
 stylua --check src tests examples
-selene src tests examples
+selene src examples
 ```
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidance. Test execution currently requires Roblox Studio and TestEZ to be supplied by the project maintainer.
