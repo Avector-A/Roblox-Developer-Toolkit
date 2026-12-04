@@ -1,0 +1,9 @@
+{
+  "name": "Roblox-Developer-Toolkit",
+  "tree": {
+    "$className": "ReplicatedStorage",
+    "RobloxDeveloperToolkit": {
+      "$path": "src"
+    }
+  }
+}
