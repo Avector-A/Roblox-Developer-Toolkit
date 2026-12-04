@@ -9,7 +9,7 @@ function ViewportScale.Calculate(
 	referenceSize: Vector2,
 	minimumScale: number?,
 	maximumScale: number?
- ): number
+): number
 	local minimum = minimumScale or 0.75
 	local maximum = maximumScale or 1.5
 
