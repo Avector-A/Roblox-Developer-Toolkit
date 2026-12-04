@@ -30,9 +30,10 @@ See [`examples/`](examples/) for usage and [`docs/`](docs/) for module behavior.
 
 ## Development
 
-Install Rojo, StyLua, and Selene, then run:
+Install [Rokit](https://github.com/rojo-rbx/rokit) using its setup instructions, then run `rokit install` to install the pinned project tools. Run these commands from the repository root:
 
 ```sh
+rokit install
 rojo build default.project.json -o build.rbxlx
 stylua --check src tests examples
 selene src examples
